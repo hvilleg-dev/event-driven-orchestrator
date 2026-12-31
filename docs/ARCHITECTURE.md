@@ -1,5 +1,7 @@
 # 📐 Architecture — Event-Driven Orchestrator
 
+> **Note on the current code:** the event log and saga state live in memory, in one process. Persistence, scaling and recovery described below are design targets, not features of this version.
+
 ## System Overview
 
 ```mermaid

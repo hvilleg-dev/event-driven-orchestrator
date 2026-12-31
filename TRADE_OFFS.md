@@ -1,5 +1,7 @@
 # ⚖️ Architecture Trade-offs & Decision Log
 
+> **Note on the current code:** the event log and saga state live in memory, in one process. Persistence, scaling and recovery described below are design targets, not features of this version.
+
 ## ADR 1: Event Sourcing Over State-Based Architecture
 
 ### Context

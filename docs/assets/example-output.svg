@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="356" viewBox="0 0 820 356" role="img" aria-label="Output of the order saga example: shipping fails, inventory and payment are compensated">
+<rect width="100%" height="100%" rx="12" fill="#0b1e3a"/>
+<rect width="100%" height="36" rx="12" fill="#12305c"/><rect y="24" width="100%" height="12" fill="#12305c"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="410.0" y="23" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9cc9ff">terminal</text>
+<text x="22" y="64" font-family="Consolas, Menlo, monospace" font-size="15" xml:space="preserve"><tspan fill="#5ec8ff">$</tspan><tspan fill="#e6f1ff"> npm run example</tspan></text>
+<text x="22" y="88" font-family="Consolas, Menlo, monospace" font-size="15" fill="#7fd3ff" xml:space="preserve">Order A-1042, saga b50b2125</text>
+<text x="22" y="112" font-family="Consolas, Menlo, monospace" font-size="15" fill="#7ee2a8" xml:space="preserve">  saga.started</text>
+<text x="22" y="136" font-family="Consolas, Menlo, monospace" font-size="15" fill="#7ee2a8" xml:space="preserve">  saga.step.completed        payment</text>
+<text x="22" y="160" font-family="Consolas, Menlo, monospace" font-size="15" fill="#7ee2a8" xml:space="preserve">  saga.step.completed        inventory</text>
+<text x="22" y="184" font-family="Consolas, Menlo, monospace" font-size="15" fill="#ff8a80" xml:space="preserve">  saga.step.failed           shipping  (carrier API timed out)</text>
+<text x="22" y="208" font-family="Consolas, Menlo, monospace" font-size="15" fill="#ffd36e" xml:space="preserve">  saga.compensation.executed inventory</text>
+<text x="22" y="232" font-family="Consolas, Menlo, monospace" font-size="15" fill="#ffd36e" xml:space="preserve">  saga.compensation.executed payment</text>
+<text x="22" y="256" font-family="Consolas, Menlo, monospace" font-size="15" fill="#ff8a80" xml:space="preserve">  saga.failed</text>
+<text x="22" y="280" font-family="Consolas, Menlo, monospace" font-size="15" fill="#ff8a80" xml:space="preserve">Result: failed, Step &quot;shipping&quot; failed: carrier API timed out</text>
+<text x="22" y="304" font-family="Consolas, Menlo, monospace" font-size="15" fill="#ffd36e" xml:space="preserve">Undone: inventory, payment</text>
+</svg>
